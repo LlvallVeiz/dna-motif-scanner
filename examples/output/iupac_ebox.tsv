@@ -1,0 +1,5 @@
+seq_id	start	end	strand	matched	score	rel_score	p_value
+prom1	41	46	+	CAGCTG	6.0000	1.0000	0.003906
+prom1	41	46	-	CAGCTG	6.0000	1.0000	0.003906
+prom2	31	36	+	CATATG	6.0000	1.0000	0.003906
+prom2	31	36	-	CATATG	6.0000	1.0000	0.003906

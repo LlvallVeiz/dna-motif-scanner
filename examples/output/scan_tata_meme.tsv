@@ -1,0 +1,4 @@
+seq_id	start	end	strand	matched	score	rel_score	p_value
+prom1	21	26	+	TATAAA	9.9066	1.0000	0.0004883
+prom1	57	62	-	TATAAA	9.9066	1.0000	0.0004883
+prom2	11	16	+	TATAAT	6.3623	0.8781	0.001953

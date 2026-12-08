@@ -1,0 +1,24 @@
+== TATA PWM (pseudocount 0.5, uniform background) ==
+score(TATAAA) = 9.9066
+score(TATAAT) = 6.3623
+score(TATACA) = 4.6212
+max score = 9.9066
+min score = -19.1716
+rel_score(TATAAA) = 1.0000
+rel_score(TATAAT) = 0.8781
+rel_score(TATACA) = 0.8182
+total information content = 7.0118 bits
+
+== brute-force p-values, width-3 integer motif ==
+P(score >= 3) = 0.015625
+P(score >= 2) = 0.062500
+P(score >= 0) = 0.406250
+P(score >= -3) = 1.000000
+
+== planted sites in promoters.fa (1-based) ==
+prom1: TATAAA at 21-26
+prom1: CAGCTG at 41-46
+prom1: TTTATA at 57-62
+prom2: TATAAT at 11-16
+prom2: TATACA at 51-56
+prom2: CATATG at 31-36
